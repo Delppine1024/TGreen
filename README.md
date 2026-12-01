@@ -6,6 +6,7 @@ $$\textcolor{red}{\text{Attention! Please do not fork. If you insist to fork,  y
 
 | Upgrade    | Recommend Release Version                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | ---------- |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| v1.14 | [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.14.6/total?label=Download%40v1.14.6&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.14.6) |
 | v1.14.x-dev | [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.14.1-dev/total?label=Download%40v1.14.1-dev&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.14.1-dev) |
 | v1.13 | [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.13.7/total?label=Download%40v1.13.7&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.13.7) [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.13.6/total?label=Download%40v1.13.6&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.13.6) [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.13.4/total?label=Download%40v1.13.4&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.13.4) [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.13.2/total?label=Download%40v1.13.2&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.13.2) |
 | v1.13.x-dev | [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.13.1-dev/total?label=Download%40v1.13.1-dev&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.13.1-dev) [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.13.0-dev/total?label=Download%40v1.13.0-dev&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.13.0-dev) |
@@ -36,7 +37,7 @@ $$\textcolor{red}{\text{Attention! Please do not fork. If you insist to fork,  y
 
 # TGreen
 
-Some crack files work well on Txxxxx v1.1 (The latest support v1.13.7/v1.14.1-dev), Based on txxxxxCracker. 查看 **简体中文** 文档请戳 [这里](./README-CN.md) 。查看 **繁體中文** 文档請點擊 [這裡](./README-TW.md) 。
+Some crack files work well on Txxxxx v1.1 (The latest support v1.14.6/v1.14.1-dev), Based on txxxxxCracker. 查看 **简体中文** 文档请戳 [这里](./README-CN.md) 。查看 **繁體中文** 文档請點擊 [這裡](./README-TW.md) 。
 
 
 
@@ -110,6 +111,7 @@ ANY PROBLEMS ARISING FROM THIS WILL BE BORNE BY THE USER.
 
 | Typora Version | Windows X64 | Windows X86 |   Windows Arm    | Linux X64 |    Linux Arm     | MacOS |
 | :------------: | :---------: | :---------: | :--------------: | :-------: | :--------------: | :---: |
+| v1.14.6 | √ | √ | √ | --- | --- | × |
 | v1.14.1-dev | √ | --- | --- | --- | --- | × |
 | v1.13.7 | √ | √ | --- | --- | --- | × |
 | v1.13.6 | √ | √ | --- | √ | √ | × |
@@ -221,6 +223,7 @@ ANY PROBLEMS ARISING FROM THIS WILL BE BORNE BY THE USER.
 
 | Timeline   | Actions                                                      |
 | ---------- | ------------------------------------------------------------ |
+| 2026.12.01 | Add support for v1.14.6 on Windows x64/x86/Arm. |
 | 2026.12.01 | Add support for v1.14.1-dev on Windows x64. |
 | 2026.11.26 | Add support for v1.13.7 on Windows x64/x86. |
 | 2026.11.26 | Add support for v1.13.6 on Windows x64/x86, Linux x64/Arm. |
