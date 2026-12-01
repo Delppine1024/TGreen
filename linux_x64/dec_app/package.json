@@ -1,11 +1,11 @@
 {
     "name": "Typora",
-    "version": "1.14.8",
+    "version": "1.14.9",
     "main": "launch.dist.js",
     "family": "abnerworks",
     "private": true,
     "author": "typora.io",
     "homepage": "https://typora.io",
     "concat": "hi@typora.io",
-    "releaseId": "fb416f51"
+    "releaseId": "be82b3a0"
 }
