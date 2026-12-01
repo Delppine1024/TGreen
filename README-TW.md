@@ -6,7 +6,7 @@ $$\textcolor{red}{\text{注意！請不要 fork 本倉庫，如果您選擇fork�
 
 | 大版本     | 推薦下載版本                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | ---------- |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| v1.14 | [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.14.7/total?label=%E4%B8%8B%E8%BC%89v1.14.7&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.14.7) [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.14.6/total?label=%E4%B8%8B%E8%BC%89v1.14.6&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.14.6) |
+| v1.14 | [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.14.8/total?label=%E4%B8%8B%E8%BC%89v1.14.8&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.14.8) [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.14.7/total?label=%E4%B8%8B%E8%BC%89v1.14.7&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.14.7) [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.14.6/total?label=%E4%B8%8B%E8%BC%89v1.14.6&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.14.6) |
 | v1.14.x-dev | [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.14.1-dev/total?label=%E4%B8%8B%E8%BC%89v1.14.1-dev&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.14.1-dev) |
 | v1.13 | [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.13.7/total?label=%E4%B8%8B%E8%BC%89v1.13.7&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.13.7) [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.13.6/total?label=%E4%B8%8B%E8%BC%89v1.13.6&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.13.6) [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.13.4/total?label=%E4%B8%8B%E8%BC%89v1.13.4&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.13.4) [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.13.2/total?label=%E4%B8%8B%E8%BC%89v1.13.2&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.13.2) |
 | v1.13.x-dev | [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.13.1-dev/total?label=%E4%B8%8B%E8%BC%89v1.13.1-dev&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.13.1-dev) [![GitHub release (by tag)](https://img.shields.io/github/downloads/Delppine1024/TGreen/v1.13.0-dev/total?label=%E4%B8%8B%E8%BC%89v1.13.0-dev&style=flat)](https://github.com/Delppine1024/TGreen/releases/tag/v1.13.0-dev) |
@@ -37,7 +37,7 @@ $$\textcolor{red}{\text{注意！請不要 fork 本倉庫，如果您選擇fork�
 
 # TGreen
 
-基於 txxxxxCracker 倉庫，並獨自研發生成的用於綠化 Txxxxx v1.1 （最新支援 v1.14.7/v1.14.1-dev） 版本及以上的一些檔案。查看 **简体中文** 文档请戳 [这里](./README-CN.md) 。View the **English** version of Readme, please click [here](./README.md).
+基於 txxxxxCracker 倉庫，並獨自研發生成的用於綠化 Txxxxx v1.1 （最新支援 v1.14.8/v1.14.1-dev） 版本及以上的一些檔案。查看 **简体中文** 文档请戳 [这里](./README-CN.md) 。View the **English** version of Readme, please click [here](./README.md).
 
 
 
@@ -115,6 +115,7 @@ $$\textcolor{red}{\text{注意！請不要 fork 本倉庫，如果您選擇fork�
 
 | Typora 版本 | Windows 64 位元 | Windows 32 位元 | Windows Arm | Linux 64 位元 | Linux Arm  | MacOS |
 | :------------: | :---------: | :---------: | :--------------: | :-------: | :--------------: | :---: |
+| v1.14.8 | √ | √ | √ | √ | √ | × |
 | v1.14.7 | √ | √ | --- | --- | --- | × |
 | v1.14.6 | √ | √ | √ | --- | --- | × |
 | v1.14.1-dev | √ | --- | --- | --- | --- | × |
@@ -228,6 +229,7 @@ $$\textcolor{red}{\text{注意！請不要 fork 本倉庫，如果您選擇fork�
 
 | 時間軸 | 行動                                                                       |
 | --------- |--------------------------------------------------------------------------|
+| 2026.12.01 | 新增了對 Windows 32/64/Arm，Linux 64/Arm 系統 v1.14.8 版本的支援 |
 | 2026.12.01 | 新增了對 Windows 32/64 位元系統 v1.14.7 版本的支援 |
 | 2026.12.01 | 新增了對 Windows 32/64/Arm 系統 v1.14.6 版本的支援 |
 | 2026.12.01 | 新增了對 Windows 64 位元系統 v1.14.1-dev 版本的支援 |
